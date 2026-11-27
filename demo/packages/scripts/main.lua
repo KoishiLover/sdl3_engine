@@ -5,7 +5,7 @@ local GameScene = require("packages.scripts.Demo.GameScene")
 local SceneManager = require("packages.scripts.library.Scene.SceneManager")
 
 --窗口标题（不含 FPS）；同时用它验证文本渲染
-local TITLE = "和吕建强的伪娘百合被骚福瑞百破后双双恶堕成母猪肉便器"
+local TITLE = "Hatta STG"
 
 global_scene_manager = {}
 
